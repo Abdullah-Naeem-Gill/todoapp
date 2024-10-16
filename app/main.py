@@ -1,9 +1,10 @@
-
 from fastapi import FastAPI
 from database import get_db, init_db
 from routers import admin, user, task
 from auth import router as auth_router
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 @app.on_event("startup")
